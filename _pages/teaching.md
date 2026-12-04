@@ -17,9 +17,3 @@ Jožef Stefan International Postgraduate School
 ## Mentoring
 
 - Master's student working on bi-objective green vehicle routing (2025 - now)
-
-## Outreach
-
-- Jožef Stefan Institute Open Days
-- European Researchers' Night
-- Interactive science activities for young children, Glasgow Science Museum
