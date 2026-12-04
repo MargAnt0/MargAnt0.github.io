@@ -23,46 +23,35 @@ I am a postdoctoral researcher at the Jožef Stefan Institute in Ljubljana and a
 
 My applications include public bus networks, vehicle routing, groundwater management, maximum cuboid extraction for stone cutting and satellite ground station scheduling. I hold a PhD in Information and Communication Technologies, and I first trained as a civil engineer.
 
-## Research interests
+## Research
 
-<div class="row" markdown="1">
-<div class="col-md-6" markdown="1">
-
-**Methods**
-
-- Evolutionary and hybrid algorithms
-- Multiobjective optimization
-- Bilevel and min-max optimization
-- Optimization under uncertainty
-
-</div>
-<div class="col-md-6" markdown="1">
-
-**Applications**
-
-- Transport: public bus networks, vehicle routing, electric bus charging
-- Water management: groundwater and water supply
-- Geometric optimization: maximum cuboid extraction in stone cutting
-- Engineering: satellite ground station scheduling, reliability, CFD simulations
-
-</div>
-</div>
-
-<div class="row mt-3">
-  <div class="col-6 col-md-3 mb-3 text-center">
-    <img src="{{ '/assets/img/research/bilevel.png' | relative_url }}" class="img-fluid rounded border" alt="Bilevel optimization">
-    <div class="small text-muted mt-1">Bilevel optimization</div>
-  </div>
-  <div class="col-6 col-md-3 mb-3 text-center">
-    <img src="{{ '/assets/img/research/minmax.png' | relative_url }}" class="img-fluid rounded border" alt="Worst-case optimization">
-    <div class="small text-muted mt-1">Worst-case optimization</div>
-  </div>
-  <div class="col-6 col-md-3 mb-3 text-center">
-    <img src="{{ '/assets/img/research/routing.png' | relative_url }}" class="img-fluid rounded border" alt="Vehicle routing">
-    <div class="small text-muted mt-1">Vehicle routing</div>
-  </div>
-  <div class="col-6 col-md-3 mb-3 text-center">
-    <img src="{{ '/assets/img/research/cuboid.png' | relative_url }}" class="img-fluid rounded border" alt="Cuboid extraction in stone">
-    <div class="small text-muted mt-1">Cuboid extraction in stone</div>
+<div class="row align-items-center research-row">
+  <div class="col-sm-5"><img src="{{ '/assets/img/research/bilevel.png' | relative_url }}" class="img-fluid" alt="Bilevel and min-max optimization"></div>
+  <div class="col-sm-7">
+    <h3>Bilevel and min-max optimization</h3>
+    <p>Hierarchical problems where a leader decides first and a follower responds. Evolutionary and hybrid algorithms for bilevel and min-max problems.</p>
   </div>
 </div>
+<div class="row align-items-center research-row">
+  <div class="col-sm-5"><img src="{{ '/assets/img/research/minmax.png' | relative_url }}" class="img-fluid" alt="Optimization under uncertainty"></div>
+  <div class="col-sm-7">
+    <h3>Optimization under uncertainty</h3>
+    <p>Solutions that stay good in the worst case, not only for the nominal scenario.</p>
+  </div>
+</div>
+<div class="row align-items-center research-row">
+  <div class="col-sm-5"><img src="{{ '/assets/img/research/routing.png' | relative_url }}" class="img-fluid" alt="Transport"></div>
+  <div class="col-sm-7">
+    <h3>Transport</h3>
+    <p>Public bus networks, vehicle routing and electric bus charging.</p>
+  </div>
+</div>
+<div class="row align-items-center research-row">
+  <div class="col-sm-5"><img src="{{ '/assets/img/research/cuboid.png' | relative_url }}" class="img-fluid" alt="Geometric optimization"></div>
+  <div class="col-sm-7">
+    <h3>Geometric optimization</h3>
+    <p>Finding the largest cuboid inside a polyhedron, for stone cutting and mining.</p>
+  </div>
+</div>
+
+I also work on multiobjective optimization, groundwater management, and engineering applications such as satellite ground station scheduling and reliability.
