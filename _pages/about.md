@@ -47,3 +47,22 @@ My applications include public bus networks, vehicle routing, groundwater manage
 
 </div>
 </div>
+
+<div class="row mt-3">
+  <div class="col-6 col-md-3 mb-3 text-center">
+    <img src="{{ '/assets/img/research/bilevel.png' | relative_url }}" class="img-fluid rounded border" alt="Bilevel optimization">
+    <div class="small text-muted mt-1">Bilevel optimization</div>
+  </div>
+  <div class="col-6 col-md-3 mb-3 text-center">
+    <img src="{{ '/assets/img/research/minmax.png' | relative_url }}" class="img-fluid rounded border" alt="Worst-case optimization">
+    <div class="small text-muted mt-1">Worst-case optimization</div>
+  </div>
+  <div class="col-6 col-md-3 mb-3 text-center">
+    <img src="{{ '/assets/img/research/routing.png' | relative_url }}" class="img-fluid rounded border" alt="Vehicle routing">
+    <div class="small text-muted mt-1">Vehicle routing</div>
+  </div>
+  <div class="col-6 col-md-3 mb-3 text-center">
+    <img src="{{ '/assets/img/research/cuboid.png' | relative_url }}" class="img-fluid rounded border" alt="Cuboid extraction in stone">
+    <div class="small text-muted mt-1">Cuboid extraction in stone</div>
+  </div>
+</div>
