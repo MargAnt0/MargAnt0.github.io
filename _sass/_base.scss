@@ -1433,3 +1433,15 @@ figure.cover {
     margin-bottom: 0;
   }
 }
+
+.cv-tabs {
+  margin-bottom: 0.5rem;
+  .nav-link.active {
+    color: var(--global-theme-color);
+  }
+}
+
+.cv-pdf {
+  margin: 1rem 0 0;
+  text-align: right;
+}
