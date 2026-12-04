@@ -50,15 +50,6 @@
   contents:
   - Evaluating metaheuristics for the Capacitated Vehicle Routing Problem, National Technical University of Athens, July 2026
   - 'Bilevel and min-max optimization: evolutionary approaches to hierarchical and worst-case problems, National Technical University of Athens, July 2025'
-- title: Teaching
-  type: list
-  contents:
-  - Applied Optimization Methods (MSc course), Jožef Stefan International Postgraduate School
-  - Advanced Optimization Modelling and Methods (PhD course), Jožef Stefan International Postgraduate School
-- title: Mentoring
-  type: list
-  contents:
-  - Mentor of a Master's student working on bi-objective green vehicle routing (2025 - now)
 - title: Service
   type: list
   contents:

@@ -2,11 +2,24 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Materials for courses you taught. Replace this text with your description.
+description:
 nav: true
 nav_order: 6
 ---
 
-For now, this page is assumed to be a static description of your courses. You can convert it to a collection similar to `_projects/` so that you can have a dedicated page for each course.
+## Courses
 
-Organize your courses by years, topics, or universities, however you like!
+Jožef Stefan International Postgraduate School
+
+- Applied Optimization Methods (MSc)
+- Advanced Optimization Modelling and Methods (PhD)
+
+## Mentoring
+
+- Master's student working on bi-objective green vehicle routing (2025 - now)
+
+## Outreach
+
+- Jožef Stefan Institute Open Days
+- European Researchers' Night
+- Interactive science activities for young children, Glasgow Science Museum

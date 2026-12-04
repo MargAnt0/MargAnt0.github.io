@@ -4,7 +4,7 @@ permalink: /software/
 title: software
 description: Web apps and tools from my research.
 nav: true
-nav_order: 3
+nav_order: 5
 ---
 
 <div class="row row-cols-1 row-cols-md-3">
