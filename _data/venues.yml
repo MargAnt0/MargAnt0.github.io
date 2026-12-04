@@ -1,9 +1,12 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
-
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+"C&IE":
+  color: "#1f4e6b"
+"ORP":
+  color: "#1f4e6b"
+"OPTE":
+  color: "#1f4e6b"
+"Mathematics":
+  color: "#1f4e6b"
+"Min. Rev.":
+  color: "#1f4e6b"
+"DWT":
+  color: "#1f4e6b"

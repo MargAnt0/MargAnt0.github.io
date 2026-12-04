@@ -1417,3 +1417,15 @@ figure.cover {
     color: #23212d !important;
   }
 }
+
+.post-header .post-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+
+.research-tiles {
+  .card { overflow: hidden; }
+  .card-img-top { height: 110px; object-fit: cover; }
+  .card-title { font-size: 1.05rem; margin-bottom: 0.3rem; }
+  .card-text { font-size: 0.875rem; color: var(--global-text-color-light); }
+}
