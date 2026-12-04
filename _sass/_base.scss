@@ -1418,9 +1418,13 @@ figure.cover {
   }
 }
 
-.research-row {
-  padding: 1.25rem 0;
-  border-top: 1px solid var(--global-divider-color);
-  h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
-  p { margin-bottom: 0; color: var(--global-text-color-light); }
+.research-grid { margin-top: 0.5rem; margin-bottom: 0.5rem; }
+.research-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 15px;
+  img { width: 45%; flex-shrink: 0; }
+  h3 { font-size: 1rem; margin-bottom: 0.2rem; }
+  p { margin: 0; font-size: 0.875rem; color: var(--global-text-color-light); }
 }
