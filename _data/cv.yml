@@ -1,66 +1,66 @@
 - title: Experience
   type: time_table
   contents:
-  - title: Assistant in Computer Science
-    institution: Jožef Stefan International Postgraduate School, Ljubljana, Slovenia
-    year: 2025 - now
-  - title: Postdoctoral researcher, Computer Systems Department
-    institution: Jožef Stefan Institute, Ljubljana, Slovenia
-    year: 2025 - now
-  - title: Researcher, Computer Systems Department
-    institution: Jožef Stefan Institute, Ljubljana, Slovenia
-    year: 2017 - 2025
-  - title: Secondment
-    institution: Ghent University, Belgium
-    year: '2019'
-  - title: Secondment
-    institution: ESTECO, Trieste, Italy
-    year: '2019'
+    - title: Assistant in Computer Science
+      institution: Jožef Stefan International Postgraduate School, Ljubljana, Slovenia
+      year: 2025 - now
+    - title: Postdoctoral researcher, Computer Systems Department
+      institution: Jožef Stefan Institute, Ljubljana, Slovenia
+      year: 2025 - now
+    - title: Researcher, Computer Systems Department
+      institution: Jožef Stefan Institute, Ljubljana, Slovenia
+      year: 2017 - 2025
+    - title: Secondment
+      institution: Ghent University, Belgium
+      year: "2019"
+    - title: Secondment
+      institution: ESTECO, Trieste, Italy
+      year: "2019"
 - title: Education
   type: time_table
   contents:
-  - title: PhD in Information and Communication Technologies
-    institution: Jožef Stefan International Postgraduate School, Ljubljana, Slovenia
-    year: '2025'
-    description:
-    - 'Thesis: Evolutionary Algorithms for Optimizing Pessimistic Bilevel Problems and Min-Max Problems'
-  - title: MSc in Computational Physics
-    institution: Aristotle University of Thessaloniki, Greece
-    year: '2020'
-  - title: MSc in Environmental Protection and Sustainable Development
-    institution: Aristotle University of Thessaloniki, Greece
-    year: '2015'
-  - title: Diploma (integrated MEng) in Civil Engineering
-    institution: Aristotle University of Thessaloniki, Greece
-    year: '2014'
+    - title: PhD in Information and Communication Technologies
+      institution: Jožef Stefan International Postgraduate School, Ljubljana, Slovenia
+      year: "2025"
+      description:
+        - "Thesis: Evolutionary Algorithms for Optimizing Pessimistic Bilevel Problems and Min-Max Problems"
+    - title: MSc in Computational Physics
+      institution: Aristotle University of Thessaloniki, Greece
+      year: "2020"
+    - title: MSc in Environmental Protection and Sustainable Development
+      institution: Aristotle University of Thessaloniki, Greece
+      year: "2015"
+    - title: Diploma (integrated MEng) in Civil Engineering
+      institution: Aristotle University of Thessaloniki, Greece
+      year: "2014"
 - title: Honors and Awards
   type: time_table
   contents:
-  - year: 2026
-    items:
-    - Seal of Excellence, Marie Skłodowska-Curie Postdoctoral Fellowship
-  - year: 2023
-    items:
-    - 3rd Poster Award, International Conference on Bilevel Optimization
-  - year: 2017
-    items:
-    - Marie Skłodowska-Curie Early Stage Researcher Fellowship (2017 - 2020)
+    - year: 2026
+      items:
+        - Seal of Excellence, Marie Skłodowska-Curie Postdoctoral Fellowship
+    - year: 2023
+      items:
+        - 3rd Poster Award, International Conference on Bilevel Optimization
+    - year: 2017
+      items:
+        - Marie Skłodowska-Curie Early Stage Researcher Fellowship (2017 - 2020)
 - title: Invited Lectures
   type: list
   contents:
-  - Evaluating metaheuristics for the Capacitated Vehicle Routing Problem, National Technical University of Athens, July 2026
-  - 'Bilevel and min-max optimization: evolutionary approaches to hierarchical and worst-case problems, National Technical University of Athens, July 2025'
+    - Evaluating metaheuristics for the Capacitated Vehicle Routing Problem, National Technical University of Athens, July 2026
+    - "Bilevel and min-max optimization: evolutionary approaches to hierarchical and worst-case problems, National Technical University of Athens, July 2025"
 - title: Service
   type: list
   contents:
-  - Organizing committee, BIOMA 2020
-  - Reviewer, International Journal of Digital Earth (Taylor & Francis)
-  - Reviewer, Expert Systems with Applications (Elsevier)
-  - Reviewer, Operations Research Perspectives (Elsevier)
-  - Reviewer, Scientific Reports (Nature Portfolio)
+    - Organizing committee, BIOMA 2020
+    - Reviewer, International Journal of Digital Earth (Taylor & Francis)
+    - Reviewer, Expert Systems with Applications (Elsevier)
+    - Reviewer, Operations Research Perspectives (Elsevier)
+    - Reviewer, Scientific Reports (Nature Portfolio)
 - title: Outreach
   type: list
   contents:
-  - Jožef Stefan Institute Open Days
-  - European Researchers' Night
-  - Interactive science activities for young children, Glasgow Science Museum
+    - Jožef Stefan Institute Open Days
+    - European Researchers' Night
+    - Interactive science activities for young children, Glasgow Science Museum
