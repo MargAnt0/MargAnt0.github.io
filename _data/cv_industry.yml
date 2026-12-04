@@ -8,72 +8,83 @@
       institution: Jožef Stefan Institute, Ljubljana, Slovenia
       year: 2017 - 2025
       description:
-        - Data-driven framework for public bus network optimization and network-based accessibility gap analysis (UPSCALE)
-        - Algorithm for maximum cuboid extraction in polyhedra for mining and stone cutting, and the maxQ web application built around it (AI-COSTSQO)
-        - Framework for applying AI/ML models in reliability; research on electric motor measurement systems (iRel40)
-        - Evolutionary algorithms for bilevel and min-max optimization (UTOPIAE)
-    - title: Secondment, R&D group
-      institution: ESTECO (optimization software company), Trieste, Italy
-      year: "2019"
+        - "UTOPIAE H2020 ETN, 2017-2020: Competitively selected as Marie Skłodowska-Curie Early Stage Researcher within a 15-partner European network bridging optimization and uncertainty quantification for aerospace systems. Designed and implemented novel evolutionary algorithms for bilevel and min-max optimization problems; contributed to project deliverables, scientific dissemination, outreach and training activities; collaborated with academic and industry partners across Europe through secondments and network events."
+        - "IREL H2020, 2020-2023: Developed a framework for applying AI/ML models in reliability; contributed to research on electric motor measurement systems; published findings in Springer and IEEE."
+        - "UPSCALE, 2023-2025: Developed a data-driven framework for public bus network optimization and network-based accessibility gap analysis; led bus stop siting research for the city of Kranj; coordinated reporting and meetings with local authorities; mentored students throughout the project."
+        - "AICOSTSQO, 2022-2025: Developed an algorithm for maximum cuboid extraction in polyhedra applied to mining and stone cutting optimization; built and deployed a web application around the solution; managed cross-partner communication and delivered core project outputs."
+    - title: Secondment as ESR at Department of Electronics and information systems
+      institution: Ghent University, Ghent, Belgium
+      year: September - December 2019
       description:
-        - Research on adaptive evolutionary surrogate-based approaches for bilevel optimization; technical presentations to the R&D team
+        - Collaborated with Ghent University researchers on bounding limit expectations of imprecise Markov chains using evolutionary algorithms; formulated the problem as a bilevel optimization problem and applied state-of-the-art evolutionary algorithms to solve it; presented findings at an international conference.
+    - title: Secondment as ESR at RnD group
+      institution: ESTECO software company, Trieste, Italy
+      year: January - March 2019
+      description:
+        - Embedded within the R&D team of a leading optimization software company; contributed to research on adaptive evolutionary surrogate-based approaches for bilevel optimization; delivered technical presentations and participated actively in R&D meetings and discussions.
     - title: Civil engineer
       institution: Municipal water and sewage service of Pella regional unit, Giannitsa, Greece
-      year: "2016"
+      year: January - August 2016
       description:
-        - Planning, design and supervision of installation and operation of water supply and sewerage systems
-        - Environmental impact assessments; mapping of water and sewerage networks in CAD and QGIS
+        - "Main Responsibilities: planning, design, supervising of installation and operation of water supply and sewerage systems, project planning, composing environmental impact assessments for various projects, mapping of water and sewerage pipe networks in CAD topographical maps and QGIS"
     - title: Civil engineer
       institution: Technical office, Giannitsa, Greece
-      year: 2014 - 2017
+      year: April 2014 - December 2015, September 2016 - October 2017
       description:
-        - Detailed AutoCAD drawings of topographical maps and residential constructions; site supervision and survey measurements
+        - Sketching detailed drawings (AutoCAD) of topographical maps, site supervisions and survey measurements in residential constructions and sketching detailed drawings of these constructions, office administration
+- title: Education
+  type: time_table
+  contents:
+    - title: "PhD in Information and Communication Technologies (ICT), Advisor: Assoc. Prof. Gregor Papa"
+      institution: Jožef Stefan Postgraduate School, Ljubljana, Slovenia
+      year: 2017 - 2025
+      description:
+        - "Thesis: Evolutionary Algorithms for Optimizing Pessimistic Bilevel Problems and Min-Max Problems"
+        - "Areas of research: Evolutionary and Hybrid Algorithms, Bilevel Optimization, Optimization under Uncertainty"
+    - title: MSc in Computational Physics
+      institution: Aristotle University of Thessaloniki, Thessaloniki, Greece
+      year: 2016 - 2020
+      description:
+        - 'Thesis: "Nested Differential Evolution for Two-level Optimization Problems"'
+    - title: MSc in Environmental Protection and Sustainable Development
+      institution: Aristotle University of Thessaloniki, Thessaloniki, Greece
+      year: 2014 - 2015
+      description:
+        - 'Thesis: "Groundwater management optimization with combined use of Harmony Search Algorithm and modular finite-difference flow model Modflow"'
+    - title: Erasmus Student at Faculty of Civil Engineering
+      institution: RWTH, Aachen, Germany
+      year: March - August 2013
+    - title: Diploma with Integrated Master of Engineering (MEng) in Civil Engineering
+      institution: Aristotle University of Thessaloniki, Thessaloniki, Greece
+      year: 2006 - 2014
+      description:
+        - 'Thesis: "Optimization of drilling and pumping conditions of the water supply of the municipality of Giannitsa with the use of genetic algorithms"'
 - title: Skills
   type: map
   contents:
     - name: Programming
-      value: Python (NumPy, SciPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, PyTorch), R (tidyverse, ggplot2, caret), Matlab; Git/GitHub
-    - name: Optimization
-      value: SciPy.optimize, PuLP, OR-Tools, Pyomo, Gurobi, CVXPY, Matlab Optimization Toolbox
-    - name: Data and statistics
-      value: SQL, SPSS, statistics and modelling in Python and R
-    - name: Engineering software
-      value: EPANET, MODFLOW, AutoCAD, QGIS
-    - name: Documentation
-      value: LaTeX, Microsoft Office (Excel, VBA, PowerPoint)
-- title: Software
-  type: list
-  contents:
-    - "maxQ: web app for finding the maximum-volume cuboid inside a polyhedron"
-    - "CVRP benchmarking tool: Streamlit app comparing heuristics, genetic algorithms and hybrid genetic search"
-    - "Bus network workflow: data-driven planning of bus timetables and stop locations"
-- title: Education
-  type: time_table
-  contents:
-    - title: PhD in Information and Communication Technologies
-      institution: Jožef Stefan International Postgraduate School, Ljubljana, Slovenia
-      year: "2025"
-    - title: MSc in Computational Physics
-      institution: Aristotle University of Thessaloniki, Greece
-      year: "2020"
-    - title: MSc in Environmental Protection and Sustainable Development
-      institution: Aristotle University of Thessaloniki, Greece
-      year: "2015"
-    - title: Diploma (integrated MEng) in Civil Engineering
-      institution: Aristotle University of Thessaloniki, Greece
-      year: "2014"
-- title: Certificates
-  type: list
-  contents:
-    - IBM Data Science, IBM on Coursera (2023)
-    - Machine Learning, Stanford University and DeepLearning.AI on Coursera (2022)
-    - Google Data Analytics, Google on Coursera (2022)
+      value: Python (NumPy, SciPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, PyTorch, SciPy.optimize, PuLP, OR-Tools, Pyomo, Gurobi, CVXPY), R (tidyverse, ggplot2, caret), Matlab (Optimization Toolbox); version control (Git/GitHub).
+    - name: Statistical Analysis
+      value: SPSS, advanced statistics & modeling in Python/R
+    - name: Databases
+      value: SQL (data querying, joins, aggregation)
+    - name: Domain-Specific Software
+      value: EPANET, Modflow (water supply & groundwater modeling), AutoCAD, QGIS (spatial analysis, mapping)
+    - name: Documentation & Communication
+      value: LaTeX (scientific writing, formatting), Microsoft Office (Excel data analysis, VBA, PowerPoint presentations)
 - title: Languages
   type: map
   contents:
-    - name: Greek
-      value: Native
-    - name: English
-      value: Fluent (Certificate of Proficiency in English, University of Michigan)
     - name: German
-      value: Intermediate (Goethe-Zertifikat C1)
+      value: Intermediate (Goethe-Zertifikat C1, 2014)
+    - name: English
+      value: Fluent (Certificate of Proficiency in English, University of Michigan, 2004)
+    - name: Greek
+      value: Mother tongue
+- title: Online Certificates
+  type: list
+  contents:
+    - IBM Data Science by IBM on Coursera, March 2023
+    - Machine Learning by Stanford University & DeepLearning.AI on Coursera, September 2022
+    - Google Data Analytics by Google on Coursera, April 2022
+    - Certified Peer Reviewer Course by Researcher Academy on Elsevier, November 2021
