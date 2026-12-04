@@ -1,3 +1,30 @@
+- title: Education
+  type: time_table
+  contents:
+    - title: "PhD in Information and Communication Technologies (ICT), Advisor: Assoc. Prof. Gregor Papa"
+      institution: Jožef Stefan Postgraduate School, Ljubljana, Slovenia
+      year: 2017 - 2025
+      description:
+        - "Thesis: Evolutionary Algorithms for Optimizing Pessimistic Bilevel Problems and Min-Max Problems"
+        - "Areas of research: Evolutionary and Hybrid Algorithms, Bilevel Optimization, Optimization under Uncertainty"
+    - title: MSc in Computational Physics
+      institution: Aristotle University of Thessaloniki, Thessaloniki, Greece
+      year: 2016 - 2020
+      description:
+        - 'Thesis: "Nested Differential Evolution for Two-level Optimization Problems"'
+    - title: MSc in Environmental Protection and Sustainable Development
+      institution: Aristotle University of Thessaloniki, Thessaloniki, Greece
+      year: 2014 - 2015
+      description:
+        - 'Thesis: "Groundwater management optimization with combined use of Harmony Search Algorithm and modular finite-difference flow model Modflow"'
+    - title: Erasmus Student at Faculty of Civil Engineering
+      institution: RWTH, Aachen, Germany
+      year: March - August 2013
+    - title: Diploma with Integrated Master of Engineering (MEng) in Civil Engineering
+      institution: Aristotle University of Thessaloniki, Thessaloniki, Greece
+      year: 2006 - 2014
+      description:
+        - 'Thesis: "Optimization of drilling and pumping conditions of the water supply of the municipality of Giannitsa with the use of genetic algorithms"'
 - title: Experience
   type: time_table
   contents:
@@ -32,33 +59,6 @@
       year: April 2014 - December 2015, September 2016 - October 2017
       description:
         - Sketching detailed drawings (AutoCAD) of topographical maps, site supervisions and survey measurements in residential constructions and sketching detailed drawings of these constructions, office administration
-- title: Education
-  type: time_table
-  contents:
-    - title: "PhD in Information and Communication Technologies (ICT), Advisor: Assoc. Prof. Gregor Papa"
-      institution: Jožef Stefan Postgraduate School, Ljubljana, Slovenia
-      year: 2017 - 2025
-      description:
-        - "Thesis: Evolutionary Algorithms for Optimizing Pessimistic Bilevel Problems and Min-Max Problems"
-        - "Areas of research: Evolutionary and Hybrid Algorithms, Bilevel Optimization, Optimization under Uncertainty"
-    - title: MSc in Computational Physics
-      institution: Aristotle University of Thessaloniki, Thessaloniki, Greece
-      year: 2016 - 2020
-      description:
-        - 'Thesis: "Nested Differential Evolution for Two-level Optimization Problems"'
-    - title: MSc in Environmental Protection and Sustainable Development
-      institution: Aristotle University of Thessaloniki, Thessaloniki, Greece
-      year: 2014 - 2015
-      description:
-        - 'Thesis: "Groundwater management optimization with combined use of Harmony Search Algorithm and modular finite-difference flow model Modflow"'
-    - title: Erasmus Student at Faculty of Civil Engineering
-      institution: RWTH, Aachen, Germany
-      year: March - August 2013
-    - title: Diploma with Integrated Master of Engineering (MEng) in Civil Engineering
-      institution: Aristotle University of Thessaloniki, Thessaloniki, Greece
-      year: 2006 - 2014
-      description:
-        - 'Thesis: "Optimization of drilling and pumping conditions of the water supply of the municipality of Giannitsa with the use of genetic algorithms"'
 - title: Skills
   type: map
   contents:
@@ -81,6 +81,10 @@
       value: Fluent (Certificate of Proficiency in English, University of Michigan, 2004)
     - name: Greek
       value: Mother tongue
+- title: Publications
+  type: list
+  contents:
+    - Full list on the <a href="/publications/">publications</a> page
 - title: Online Certificates
   type: list
   contents:
@@ -88,3 +92,20 @@
     - Machine Learning by Stanford University & DeepLearning.AI on Coursera, September 2022
     - Google Data Analytics by Google on Coursera, April 2022
     - Certified Peer Reviewer Course by Researcher Academy on Elsevier, November 2021
+- title: Scholarships and Awards
+  type: list
+  contents:
+    - Seal of Excellence, Marie Skłodowska-Curie Postdoctoral Fellowship (MSCA PF), February 2026
+    - 3rd Poster Award at International Bilevel Conference, August 2023
+    - Sponsorship by ESA for attending Ladybird Guide to Spacecraft Operations Training Course, November 2018
+    - Marie Skłodowska-Curie ESR Fellowship, grant agreement No 722734, 2017 - 2020
+    - IKY- Erasmus scholarship, European Commission, Thessaloniki, Greece, March 2013 - August 2013
+- title: Extracurricular Activities
+  type: list
+  contents:
+    - Member at IEEE, 2022 - Current
+    - Member of Technical Chamber of Greece, 2014 - Current
+    - "Participation in Bonding Engineering Competition, RWTH, May 2013: Recognized as the top team for teamwork"
+    - 'Volunteer at youth exchange program "ASHURE-NOAH''S PUDING", July 2011: As a member of YOUTHNET-Hellas Organization'
+    - Member of the Photography Community, Aristotle University of Thessaloniki, September 2010 - 2012
+    - Theatrical Education, Aktis Aeliou School of Theater, Thessaloniki, September 2006 - 2009
