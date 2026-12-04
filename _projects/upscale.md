@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "UPSCALE (2023-2025)"
-description: Public bus network optimization and accessibility gap analysis.
+title: "Public bus network optimization"
+description: "UPSCALE, 2023-2025"
 importance: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "AICOSTSQO (2022-2025)"
-description: Maximum cuboid extraction for mining and stone cutting.
+title: "Optimization of stone quarrying"
+description: "AI-COSTSQO, 2022-2025"
 importance: 4
 ---
 

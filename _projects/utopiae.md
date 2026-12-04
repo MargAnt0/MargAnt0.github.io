@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "UTOPIAE (2017-2020)"
-description: Optimization and uncertainty quantification for aerospace.
+title: "Optimization under uncertainty in aerospace"
+description: "UTOPIAE, 2017-2020"
 importance: 6
 ---
 

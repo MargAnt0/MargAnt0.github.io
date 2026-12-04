@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "KReATIVE (2025-2026)"
-description: Urban mobility optimization for the city of Kranj.
+title: "Urban mobility optimization in Kranj"
+description: "KReATIVE, 2025-2026"
 importance: 2
 ---
 

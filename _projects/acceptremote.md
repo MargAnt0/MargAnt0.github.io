@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "AcceptRemote (2026-2029)"
-description: Acceptance of remote operations for connected, cooperative and automated mobility.
+title: "Remote operations for automated mobility"
+description: "AcceptRemote, 2026-2029"
 importance: 1
 ---
 

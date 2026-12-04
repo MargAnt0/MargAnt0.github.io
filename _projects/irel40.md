@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "iRel40 (2020-2023)"
-description: AI and machine learning in reliability.
+title: "AI for reliability"
+description: "iRel40, 2020-2023"
 importance: 5
 ---
 
