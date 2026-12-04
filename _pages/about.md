@@ -25,6 +25,9 @@ My applications include public bus networks, vehicle routing, groundwater manage
 
 ## Research interests
 
+<div class="row" markdown="1">
+<div class="col-md-6" markdown="1">
+
 **Methods**
 
 - Evolutionary and hybrid algorithms
@@ -32,9 +35,15 @@ My applications include public bus networks, vehicle routing, groundwater manage
 - Bilevel and min-max optimization
 - Optimization under uncertainty
 
+</div>
+<div class="col-md-6" markdown="1">
+
 **Applications**
 
 - Transport: public bus networks, vehicle routing, electric bus charging
 - Water management: groundwater and water supply
 - Geometric optimization: maximum cuboid extraction in stone cutting
 - Engineering: satellite ground station scheduling, reliability, CFD simulations
+
+</div>
+</div>
